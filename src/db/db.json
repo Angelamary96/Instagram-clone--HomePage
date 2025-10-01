@@ -1,0 +1,240 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "user": {
+        "userId": 101,
+        "username": "Angela_mary",
+        "profilePic": "/src/assets/profile1.jpg"
+      },
+      "image": "/src/assets/post1.jpg",
+      "caption": "Enjoying a sunny day at the beach!",
+      "likes": 120,
+      "comments": [
+        {
+          "userId": 201,
+          "username": "John_doe",
+          "comment": "Looks amazing!"
+        },
+        {
+          "userId": 202,
+          "username": "sara_smith",
+          "comment": "Wish I was there!"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "user": {
+        "userId": 102,
+        "username": "Jane_doe",
+        "profilePic": "/src/assets/profile3.jpg"
+      },
+      "image": "/src/assets/post2.jpg",
+      "caption": "Delicious brunch with friends 😋",
+      "likes": 85,
+      "comments": [
+        {
+          "userId": 203,
+          "username": "mike_ross",
+          "comment": "Yummy!"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "user": {
+        "userId": 103,
+        "username": "Alex_king",
+        "profilePic": "/src/assets/profile3.jpg"
+      },
+      "image": "/src/assets/post3.jpg",
+      "caption": "Hiking adventure in the mountains 🏔️",
+      "likes": 200,
+      "comments": [
+        {
+          "userId": 204,
+          "username": "lisa_ray",
+          "comment": "Amazing view!"
+        },
+        {
+          "userId": 205,
+          "username": "tom_hardy",
+          "comment": "Where is this?"
+        }
+      ]
+    }
+  ],
+  "profile": {
+    "userId": 101,
+    "username": "Jenifer",
+    "profilePic": "/src/assets/profile1.jpg"
+  },
+  "suggestions": [
+    {
+      "userId": 101,
+      "username": "Angela_mary",
+      "profilePic": "/src/assets/profile1.jpg",
+      "id": "7cd4"
+    },
+    {
+      "userId": 102,
+      "username": "Jane_doe",
+      "profilePic": "/src/assets/profile2.jpg",
+      "id": "5a67"
+    },
+    {
+      "userId": 103,
+      "username": "Alex_king",
+      "profilePic": "/src/assets/profile1.jpg",
+      "id": "067f"
+    },
+    {
+      "userId": 104,
+      "username": "King",
+      "profilePic": "/src/assets/profile2.jpg",
+      "id": "15a1"
+    },
+    {
+      "userId": 105,
+      "username": "Alex",
+      "profilePic": "/src/assets/profile3.jpg",
+      "id": "8fa4"
+    },
+    {
+      "userId": 5,
+      "username": "Sophia",
+      "profilePic": "/src/assets/profile1.jpg",
+      "id": "9b12"
+    },
+    {
+      "userId": 6,
+      "username": "Daniel",
+      "profilePic": "/src/assets/profile2.jpg",
+      "id": "7c34"
+    },
+    {
+      "userId": 7,
+      "username": "Olivia",
+      "profilePic": "/src/assets/profile3.jpg",
+      "id": "6d56"
+    },
+    {
+      "userId": 8,
+      "username": "Liam",
+      "profilePic": "/src/assets/profile1.jpg",
+      "id": "4e78"
+    }
+  ],
+  "story": [
+    {
+      "id": "1",
+      "user": {
+        "username": "Angel",
+        "profilePic": "/src/assets/profile1.jpg"
+      },
+      "storyImage": "/src/assets/story1.jpg",
+      "time": "2h"
+    },
+    {
+      "id": "2",
+      "user": {
+        "userId": 2,
+        "username": "John_doe",
+        "profilePic": "/src/assets/profile2.jpg"
+      },
+      "storyImage": "/src/assets/story2.jpg",
+      "time": "3h"
+    },
+    {
+      "id": "3",
+      "user": {
+        "userId": 3,
+        "username": "Emma_watson",
+        "profilePic": "/src/assets/profile3.jpg"
+      },
+      "storyImage": "/src/assets/story3.jpg",
+      "time": "5h"
+    },
+    {
+      "id": 4,
+      "user": {
+        "id": 104,
+        "username": "michael",
+        "profilePic": "/src/assets/profile3.jpg"
+      },
+      "storyImage": "/src/assets/cute.jpg",
+      "time": "6h"
+    },
+    {
+      "id": 5,
+      "user": {
+        "id": 105,
+        "username": "sophia",
+        "profilePic": "/src/assets/profile2.jpg"
+      },
+      "storyImage": "/src/assets/duck.jpg",
+      "time": "7h"
+    },
+    {
+      "id": 6,
+      "user": {
+        "id": 106,
+        "username": "liam",
+        "profilePic": "/src/assets/profile1.jpg"
+      },
+      "storyImage": "/src/assets/s5.jpg",
+      "time": "8h"
+    },
+    {
+      "id": 7,
+      "user": {
+        "id": 107,
+        "username": "olivia",
+        "profilePic": "/src/assets/profile3.jpg"
+      },
+      "storyImage": "/src/assets/wall.jpg",
+      "time": "9h"
+    }
+  ],
+  "followers": [
+    {
+      "username": "Angel",
+      "profilePic": "/src/assets/profile1.jpg"
+    },
+    {
+      "userId": 2,
+      "username": "John_doe",
+      "profilePic": "/src/assets/profile2.jpg"
+    },
+    {
+      "userId": 3,
+      "username": "Emma_watson",
+      "profilePic": "/src/assets/profile3.jpg"
+    },
+    {
+      "id": "8fa4",
+      "username": "Alex"
+    },
+    {
+      "id": "7cd4",
+      "username": "Angela_mary"
+    },
+    {
+      "id": "067f",
+      "username": "Alex_king"
+    },
+    {
+      "id": "7cd4",
+      "username": "Angela_mary"
+    },
+    {
+      "id": "7cd4",
+      "username": "Angela_mary"
+    },
+    {
+      "id": "7cd4",
+      "username": "Angela_mary"
+    }
+  ]
+}
